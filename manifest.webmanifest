@@ -1,0 +1,19 @@
+{
+  "name": "ResumeBuild — Resume Builder & Review",
+  "short_name": "ResumeBuild",
+  "description": "Build, review and improve your resume with practical career tools.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f9ff",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
