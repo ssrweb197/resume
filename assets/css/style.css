@@ -1204,3 +1204,16 @@ button:disabled{opacity:.55;cursor:not-allowed}
 @keyframes company-marquee-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media(max-width:760px){.resume-showcase{padding:42px 20px 30px}.resume-showcase-inner{grid-template-columns:1fr;gap:10px;text-align:center}.resume-showcase-copy{margin:0 auto}.resume-showcase-copy p{font-size:14px}.resume-phone-stage{min-height:450px}.resume-phone{transform:rotate(-2deg) scale(.92)}.resume-float-tag{right:2%;bottom:45px}.resume-float-spark{right:10%;top:30px}.company-marquee-section{padding-top:32px}}
 @media(prefers-reduced-motion:reduce){.phone-resume-sheet,.resume-float-spark,.company-marquee-track{animation:none}}
+
+/* ResumeBuild install app card */
+.rb-install-card{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:18px auto 22px;padding:17px 20px;max-width:1160px;border:1px solid #cbdcfb;border-radius:17px;background:linear-gradient(110deg,#eef4ff 0%,#f5f0ff 55%,#eaf8ff 100%);box-shadow:0 9px 26px rgba(37,99,235,.08)}
+.rb-install-copy{display:flex;align-items:center;gap:13px;min-width:0}
+.rb-install-mark{display:grid;place-items:center;flex:0 0 46px;height:46px;border-radius:14px;background:linear-gradient(135deg,#2563eb,#7c3aed);color:#fff;font-size:24px}
+.rb-install-copy strong{display:block;color:#172b4d;font-size:16px}
+.rb-install-copy small{display:block;color:#64748b;font-size:13px;margin-top:4px}
+.rb-install-actions{display:flex;gap:9px;flex-wrap:wrap}
+.rb-install-btn,.rb-install-help{border:0;border-radius:10px;padding:12px 17px;font-weight:800;font-size:14px;cursor:pointer}
+.rb-install-btn{background:linear-gradient(135deg,#2563eb,#6d55d9);color:#fff;box-shadow:0 5px 14px rgba(37,99,235,.18)}
+.rb-install-help{background:#fff;color:#3157a0;border:1px solid #d3def4}
+.rb-install-card[hidden]{display:none!important}
+@media(max-width:650px){.rb-install-card{margin:15px 14px 19px;padding:14px;align-items:flex-start;flex-direction:column}.rb-install-copy strong{font-size:15px}.rb-install-actions{width:100%}.rb-install-actions button{flex:1}}
